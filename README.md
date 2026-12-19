@@ -1,8 +1,7 @@
 # 放逐者手記
 
-Craft to Exile 2 (2.1.4) beginner guide for a private friends server.
+Craft to Exile 2 (2.1.4) guide for a private friends server.
 
-Two pages:
+One page: https://pych0413.github.io/cte2-guide/
 
-- Main page (play route, install, systems): https://pych0413.github.io/cte2-guide/
-- Database (gear, skills, items, prices, search): https://pych0413.github.io/cte2-guide/db.html
+Old links to `db.html#...` forward to the same place on the one page.
